@@ -1,0 +1,6 @@
+Purchase Order PO-2026-0451
+Supplier: VoltEdge Cables Pvt Ltd
+Item: Copper cable, 4 mm², single core, PVC insulated, 450/750 V, IS 694
+Qty: 500 m
+Delivery: by 15 Nov 2026
+Terms: DAP Mohali Plant

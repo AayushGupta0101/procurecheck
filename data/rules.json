@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {"id": "R1", "field": "material",      "type": "exact",        "expected": "copper",  "severity": "critical"},
+    {"id": "R2", "field": "size_mm2",      "type": "exact",        "severity": "critical"},
+    {"id": "R3", "field": "quantity_m",    "type": "tolerance",    "tolerance_pct": 1,     "severity": "high"},
+    {"id": "R4", "field": "delivery_date", "type": "on_or_before", "severity": "high"},
+    {"id": "R5", "field": "incoterm",      "type": "allowed_list", "allowed": ["DAP", "DDP"], "severity": "high"},
+    {"id": "R6", "field": "voltage",       "type": "min",          "expected": "450/750 V", "severity": "medium"},
+    {"id": "R7", "field": "standard",      "type": "exact",        "expected": "IS 694", "severity": "medium"}
+  ]
+}
